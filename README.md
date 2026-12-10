@@ -22,6 +22,4 @@ LaTeX, SymPy 스타일 문법 및 수식 내 영문·한글 텍스트를 지원�
 
 ## 🔗 Official Website | 공식 웹사이트
 
-HTML/CSS 기반의 정적 웹사이트이며, 애플리케이션의 소스코드는 포함하지 않습니다.
-GitHub Pages를 통해 웹사이트를 배포합니다.
 [Visit Lingua Equation Editor](https://hanacho-lab.github.io/lingua-equation-editor/)
